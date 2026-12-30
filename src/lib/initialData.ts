@@ -2,7 +2,7 @@ export const initialProducts = [
   {
     name: "Acve Duble",
     description: "Büyük boy ve en popüler hurma çeşitlerinden biri olan bu hurma, sağlıklı lif, vitamin ve mineral açısından zengindir. Medine'nin en değerli hurmalarındandır.",
-    price: 820,
+    price: 900,
     unit: "KG",
     category: "premium",
     image: "/products/acve-duble.png",
@@ -29,7 +29,7 @@ export const initialProducts = [
   {
     name: "Mebrum Duble",
     description: "Bu eşsiz, uzun ve ince hurmalar çok hafif tatlı bir lezzet ve çiğnenebilir bir dokuya sahiptir. Büyük boy versiyonu.",
-    price: 820,
+    price: 960,
     unit: "KG",
     category: "premium",
     image: "/products/Mebrum.png",
@@ -38,7 +38,7 @@ export const initialProducts = [
   {
     name: "Mebrum",
     description: "Bu eşsiz, uzun ve ince hurmalar çok hafif tatlı bir lezzet ve çiğnenebilir bir dokuya sahiptir.",
-    price: 590,
+    price: 780,
     unit: "KG",
     category: "klasik",
     image: "/products/Mebrum1.png",
@@ -65,7 +65,7 @@ export const initialProducts = [
   {
     name: "Amber Duble",
     description: "Büyük boy Amber hurması. Altın renkli, yumuşak ve lezzetli.",
-    price: 820,
+    price: 840,
     unit: "KG",
     category: "premium",
     image: "/products/anber-duble.png",
@@ -137,7 +137,7 @@ export const initialProducts = [
   {
     name: "Safavi",
     description: "Koyu renkli, yumuşak ve zengin aromaya sahip İran kökenli hurma çeşidi.",
-    price: 530,
+    price: 600,
     unit: "KG",
     category: "klasik",
     image: "/products/Safavi.png",
@@ -164,7 +164,7 @@ export const initialProducts = [
   {
     name: "Sukkari Mufettel Kutu 3KG",
     description: "Premium Sukkari hurması, 3 kiloluk özel kutuda. Hediye için ideal.",
-    price: 1170,
+    price: 1320,
     unit: "PAKET",
     category: "kutu",
     image: "/products/sukkari-mufettel.png",
@@ -173,7 +173,7 @@ export const initialProducts = [
   {
     name: "Sukkari Taze Duble Kutu 3KG",
     description: "Taze Sukkari hurması, büyük boy, 3 kiloluk kutuda. En taze haliyle sofranızda.",
-    price: 1170,
+    price: 1200,
     unit: "PAKET",
     category: "kutu",
     image: "/products/sukkarirutab-kutu.png",
@@ -191,7 +191,7 @@ export const initialProducts = [
   {
     name: "Taze Kutu 600 GR",
     description: "Taze hurma, 600 gramlık ekonomik paket. Günlük tüketim için ideal boyut.",
-    price: 170,
+    price: 220,
     unit: "ADET",
     category: "kutu",
     image: "/products/taze-kutu.png",
